@@ -1,0 +1,48 @@
+# World data
+server1/world/
+server2/world/
+server1/world_nether/
+server1/world_the_end/
+server2/world_nether/
+server2/world_the_end/
+
+# Logs
+server1/logs/
+server2/logs/
+
+# Secret - store separately
+#velocity/forwarding.secret
+# I decided I don't care about the risk of people finding the secret
+# If you really want to join my survival server with a cracked account, go ahead
+
+# Cache and runtime files
+server1/cache/
+server2/cache/
+server1/libraries/
+server2/libraries/
+*.jar
+
+# Logs
+velocity/logs/
+velocity/proxy.log*
+server1/logs/
+server2/logs/
+
+# Temp and generated plugin files
+server1/plugins/.paper-remapped/
+server2/plugins/.paper-remapped/
+server1/plugins/spark/tmp/
+server2/plugins/spark/tmp/
+
+# Runtime files
+velocity/.results.env
+velocity/lang/
+velocity/locations.yml
+velocity/modules.yml
+server1/.paper.env
+server1/.papermc-manifest.json
+server1/.rcon-cli.*
+server2/.paper.env
+server2/.papermc-manifest.json
+server2/.rcon-cli.*
+velocity/.papermc-manifest.json

@@ -1,0 +1,37 @@
+services:
+  velocity:
+    image: itzg/mc-proxy
+    network_mode: host
+    environment:
+      TYPE: VELOCITY
+    volumes:
+      - ./velocity:/server
+    restart: no
+
+  minecraft1:
+    image: itzg/minecraft-server
+    network_mode: host
+    environment:
+      EULA: "TRUE"
+      TYPE: PAPER
+      MEMORY: 2G
+      SERVER_PORT: "25501"
+      RCON_PORT: "25575"
+    volumes:
+      - ./server1:/data
+      - ./velocity/forwarding.secret:/server/forwarding.secret:ro
+    restart: no
+
+  minecraft2:
+    image: itzg/minecraft-server
+    network_mode: host
+    environment:
+      EULA: "TRUE"
+      TYPE: PAPER
+      MEMORY: 2G
+      SERVER_PORT: "25502"
+      RCON_PORT: "25576"
+    volumes:
+      - ./server2:/data
+      - ./velocity/forwarding.secret:/server/forwarding.secret:ro
+    restart: no
